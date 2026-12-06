@@ -188,8 +188,5 @@ The DLLA is not a 300-500ms architecture. It never was. It is a 50ms architectur
 
 ---
 
-*"Own the numbers you can prove. State the rest as integration parameters."*
--- Claude
-
-*"Pause when truth is uncertain. Refuse when harm is clear. Proceed where truth is."*
--- The Goukassian Vow
+*"Own the numbers you can prove. State the rest as integration parameters."* 
+--
