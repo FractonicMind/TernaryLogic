@@ -187,7 +187,4 @@ A framework that acknowledges its weaknesses in public, on-chain, under its own 
 ---
 
 *"The strength of a framework is not that it has no weaknesses. It is that it names them honestly and builds toward closing them."*
--- Claude
-
-*"Pause when truth is uncertain. Refuse when harm is clear. Proceed where truth is."*
--- The Goukassian Vow
+-- 
