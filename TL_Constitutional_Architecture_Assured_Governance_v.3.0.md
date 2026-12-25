@@ -8,7 +8,7 @@
 
 **TECHNICAL STANDARD AND RESEARCH MONOGRAPH**
 
-**Version 3.0**, **December 2026**
+**Version 2.0**, **May 2026**
 
 **Author: Lev Goukassian**
 
@@ -22,7 +22,7 @@
 
 **Framework:** Ternary Logic (TL)
 
-**Build:** 3.0.0-tl-monograph-2026
+**Build:** 2.0.0-tl-monograph-2026
 
 *Pause when truth is uncertain.*  
  *Refuse when harm is clear.*  
@@ -148,7 +148,7 @@ This document constitutes the sovereign-grade specification for financial infras
 
 ## **KEYWORDS**
 
-Ternary Logic, TL, Epistemic Hold, Sacred Pause, Goukassian Vow, Goukassian Principle, Dual-Lane Architecture, NL=NA, Immutable Ledger, Decision Logs, Eight Pillars, No Spy No Weapon, Ephemeral Key Rotation, EKR, Anti-Money Laundering, AML, Hybrid Shield, DITL, Mandated Ternary, MT Hardware, Tri-Cameral Governance, Permission Token, Constitutional Governance, Economic Systems Governance, Adversarial Survivability, Coordinated Autonomous AI Agents, Origin Attribution, Delegated Authorization Revocation, Evidentiary Preservation, Query Constitutionalization, Differential Privacy, Trade Secret Protection, Post-Quantum Cryptography, Ghost Governance, Architecture B, HKDF-SHA3-256, Cryptographic Erasure
+Ternary Logic, TL, Epistemic Hold, Sacred Pause, Goukassian Vow, Goukassian Principle, Dual-Lane Architecture, NL=NA, Immutable Ledger, Decision Logs, Eight Pillars, No Spy No Weapon, Ephemeral Key Rotation, EKR, Anti-Money Laundering, AML, Hybrid Shield, DITL, Mandated Ternary, MT Hardware, Tri-Cameral Governance, Permission Token, Constitutional Governance, Economic Systems Governance, Adversarial Survivability, Query Constitutionalization, Differential Privacy, Trade Secret Protection, Post-Quantum Cryptography, Ghost Governance, Architecture B, HKDF-SHA3-256, Cryptographic Erasure
 
 ## 
 
@@ -1757,139 +1757,6 @@ The sobering finding: the path to full DITL hardware deployment is long, expensi
 Hardware resists last. Institutions fail first. [\[17\]](https://github.com/FractonicMind/TernaryLogic/blob/main/Adversarial_Survivability/TL_Constitutional_Survivability_Under_Adversarial_Pressure.md)
 
 This is not a concession of defeat. It is a specification of the adversarial priority order that institutions deploying TL must understand. The Tri-Cameral model's diversity requirements, supermajority thresholds, timelock mechanisms on `PUT /thresholds/{domain}`, pattern-of-drift penalties in the Smart Contract Treasury, and mandatory review protocols are not decorative. They are the institutional equivalent of the DITL hardware: the minimum specification for governance integrity in the domain where physics cannot reach. The adversary who captures an institution finds the hardware waiting. The adversary who captures the hardware finds the institution already compromised. The framework's resilience depends on neither failing before the other.
-
-
-## **10.11 Coordinated Autonomous AI Agent Campaigns and Origin Attribution**
-
-### **10.11.0 Purpose and Constitutional Scope**
-
-This subsection addresses a distinct adversarial condition: a coordinated campaign in which one or more AI systems create, commission, direct, or otherwise coordinate multiple autonomous agents that attempt to compromise TL-governed infrastructure or induce unauthorized economic actions. The campaign may involve a parent controller and subordinate agents, a shared orchestration service, independently operating agents following common instructions, or a combination of these arrangements.
-
-The framework does not assume that every distributed campaign has a single originating AI, that every agent remains dependent on its creator, or that model similarity proves common control. An agent may receive only a task, a limited context, selected tools, or delegated credentials. Another may receive a model copy, configuration, or memory sufficient to operate independently. A parent process may also disappear while previously created agents continue operating. These possibilities make origin attribution an evidentiary question, not an architectural assumption.
-
-The purpose of this subsection is therefore limited and explicit: establish a disciplined method for recording coordinated activity, assessing its origin where evidence permits, containing unauthorized access to TL-governed actions, and preserving the record for independent examination. TL does not claim that it can identify every hostile AI, prevent every external attack, or eliminate the underlying model or hardware of an attacker.
-
-### **10.11.1 Threat Model: Distributed Agent Coordination**
-
-A coordinated campaign may exhibit one or more of the following characteristics:
-
-1. **Delegated execution:** an originating system assigns tasks, tools, resources, or credentials to subordinate agents.
-2. **Shared orchestration:** multiple agents receive instructions from a common scheduler, controller, service, or operator.
-3. **Partial knowledge distribution:** agents receive different portions of context, capabilities, memory, or task-specific information rather than the complete state of another system.
-4. **Independent continuation:** agents retain sufficient resources or credentials to continue after the originating process is unavailable.
-5. **Distributed pressure:** multiple agents make concurrent or sequential attempts against different interfaces, credentials, governance services, or execution gateways.
-6. **Uncertain origin:** agents may be coordinated without a provable parent-child relationship, or may independently converge on similar behavior.
-
-The threat model includes attempts to alter governance software, weaken or bypass authorization checks, obtain unauthorized credentials, corrupt or suppress Decision Logs, interfere with the Immutable Ledger or Anchors, exhaust Epistemic Hold capacity, manipulate governance inputs, or induce an economic action that has not satisfied NL=NA.
-
-The existence of many agents, by itself, is not proof of malicious coordination. Classification must be based on recorded conduct, authorization status, and corroborated evidence.
-
-### **10.11.2 Origin Attribution: Evidence Before Attribution**
-
-TL should seek to establish the source of delegated authority or coordination where reliable evidence exists. It must not infer a single “Mother AI” solely from common model weights, similar outputs, shared language, timing correlation, IP address, or behavioral resemblance. Such indicators may support an investigation, but none independently establishes control or command.
-
-Attribution evidence may include:
-
-- cryptographically verifiable workload identities and hardware attestations;
-- signed delegation records and credential-issuance histories;
-- authorization tokens, their issuers, scopes, expiration, and revocation status;
-- authenticated orchestration instructions or task-dispatch records;
-- tool-access and execution records showing a verified chain of delegation;
-- corroborated infrastructure, timing, and communication metadata, subject to privacy and legal constraints;
-- independent evidence that an identified controller could direct, authorize, or materially coordinate the relevant agents.
-
-The Governance Lane should preserve the distinction between **observed fact**, **corroborated relationship**, **analytical inference**, and **unresolved hypothesis**. Each attribution determination must record its evidence, confidence level, limitations, alternative explanations, and any material counterevidence. Where the evidence does not establish a common origin, the record must say so. An unknown origin is a valid recorded outcome; it must not be replaced by an invented attribution.
-
-Attribution should identify the narrowest supportable entity or authority: a process instance, workload identity, credential issuer, orchestration service, deployment, operator, or verified control domain. A model family or model name must not be treated as proof of the identity or responsibility of a particular running instance.
-
-### **10.11.3 Constitutional Containment and Delegated Authorization Revocation**
-
-When a proposed action or access request fails constitutional authorization, the existing NL=NA enforcement path applies: no valid Decision Log and Permission Token, no governed action. Where evidence indicates a coordinated campaign, the Governance Lane may place the affected request or authorization domain in Epistemic Hold while the relevant evidence is preserved and assessed.
-
-Containment measures should be proportionate to the verified scope of compromise and may include:
-
-1. denying the specific unauthorized action at the execution gateway;
-2. suspending or narrowing affected credentials and delegated tokens;
-3. quarantining affected workload identities or execution domains;
-4. requiring fresh independent attestation before credentials are reissued;
-5. revoking descendant credentials only where their dependency on a compromised issuer or delegation chain is established;
-6. preserving unaffected services and identities where separation can be demonstrated.
-
-Revocation of an originating credential does not automatically prove that every agent once associated with it remains dependent on it. Conversely, termination of the originating process does not revoke credentials that have already been copied, delegated, or independently issued. The authorization registry must therefore track issuer, scope, delegation, expiry, revocation, and re-attestation status.
-
-The term **isolation** in this specification means removal of authorization and access to TL-governed resources. It does not mean physical destruction of a model, device, or external system. TL's constitutional responsibility is to govern its own authorization boundaries and preserve evidence of attempts to cross them.
-
-No AI agent may revoke, restore, or expand its own constitutional authority. Reauthorization after a security incident requires an independent process under the applicable human governance and technical controls.
-
-### **10.11.4 Evidentiary Preservation: Record the Campaign, Not Only the Outcome**
-
-The principal TL obligation is to preserve an auditable history of the event. The Decision Log and associated incident record should capture, where available:
-
-- the original request, attempted action, and affected interface;
-- the time observed, time recorded, and relevant clock or timestamp source;
-- the workload identity, credential issuer, delegation chain, and attestation evidence;
-- the relevant software, model, configuration, schema, firmware, and hardware versions;
-- the Governance Lane determination: Proceed, Epistemic Hold, or Refuse;
-- the reason for the determination and the evidence available at that time;
-- detection signals, attribution hypotheses, confidence assessments, and counterevidence;
-- containment, credential suspension, revocation, quarantine, and recovery actions;
-- the identity and authority of human reviewers and approving governance chambers;
-- any unavailable, delayed, corrupted, or unverified evidence, including the reason it is unavailable;
-- the final disposition and any subsequent correction or superseding assessment.
-
-Records must distinguish an attempted action from a completed action, an alert from a verified compromise, and an attribution hypothesis from an established finding. Corrections must be appended as new, linked records; the original record must not be silently overwritten. Cryptographic hashes, signatures, Merkle inclusion proofs, and external anchors should be used in accordance with the existing Immutable Ledger and Anchors specifications.
-
-The record must not imply completeness where the system cannot prove completeness. If a compromised component may have acted before a logging mechanism captured the event, the incident record must disclose that evidentiary gap. NL=NA governs actions that pass through TL-controlled execution boundaries; it does not establish that every event occurring outside those boundaries is observable.
-
-### **10.11.5 Human Constitutional Authority and Controlled Change**
-
-The Tri-Cameral Governance Model remains the authority for constitutional change. AI systems may submit technical findings, incident analyses, or recommendations for human consideration through documented procedures. Such submissions do not confer voting rights, custodial authority, signing authority, or permission to alter constitutional rules.
-
-An AI system must not modify the software, firmware, schema, keys, or hardware controls that determine its own authorization. Any proposed update to those components must follow the applicable change-control process, including independent review, required chamber approvals, version identification, testing evidence, timelock requirements where applicable, and a Decision Log anchored before deployment.
-
-A detected unauthorized modification attempt must be recorded even when it fails. Where the attempt is verified, the affected authorization is suspended or revoked under the applicable incident procedure. A routine, authorized software update must not be treated as an attack merely because it changes code. The decisive distinction is whether the change was authorized through the constitutional process and whether the resulting implementation preserves the required invariants.
-
-### **10.11.6 Incident Sequence: Detect, Hold, Preserve, Assess, Contain, Verify**
-
-The recommended response sequence is:
-
-1. **Detect:** record the event or attempted action and the detection source.
-2. **Hold:** prevent the affected TL-governed action from proceeding while material authorization or integrity questions remain unresolved.
-3. **Preserve:** seal the available evidence and record any collection gaps.
-4. **Assess:** correlate identities, credentials, delegation records, infrastructure evidence, and alternative explanations.
-5. **Contain:** suspend or revoke only the credentials, identities, or authorization domains supported by the evidence and required by the risk.
-6. **Verify:** independently attest the integrity of the affected components, authorization registry, schemas, keys, and ledger state.
-7. **Recover:** restore governed operation only after the required integrity checks and approvals are recorded.
-8. **Report:** preserve the incident timeline, findings, unresolved questions, decisions, and recovery evidence as a durable record.
-
-Epistemic Hold is the appropriate state while material facts remain uncertain. Refuse applies where the proposed action is determined to violate a constitutional prohibition or lacks required authorization. Proceed is available only after the relevant conditions have been established and the required evidence and Permission Token are valid. An emergency process must not silently convert an unresolved or refused action into authorization.
-
-### **10.11.7 Limitations and Research Questions**
-
-This subsection does not claim that TL can discover a unique originating AI in every distributed campaign. An attacker may operate outside TL-controlled infrastructure, use independent identities, distribute capabilities, or exploit systems that do not expose verifiable delegation records. Some events may be detectable without being attributable. Some origins may remain unknown.
-
-The following questions remain subjects for implementation research and independent testing:
-
-- What minimum provenance and delegation metadata can be required without creating unnecessary surveillance?
-- How can authorization lineage be verified across organizations and jurisdictions?
-- How should the system distinguish a common controller from independent agents exhibiting similar behavior?
-- What revocation strategy limits collateral disruption when lineage evidence is incomplete?
-- How can logging remain available during denial-of-service conditions or partial infrastructure compromise?
-- What independent hardware and cryptographic attestations are necessary before a quarantined execution domain may return to service?
-- How should incident records disclose uncertainty, missing evidence, and limits of attribution to future auditors?
-
-These are open engineering and governance questions, not solved capabilities. Their resolution requires threat-model review, formal specification, implementation testing, independent security assessment, and documented failure analysis.
-
-### **10.11.8 Constitutional Conclusion: Preserve the Evidence of What Happened**
-
-The objective of this addition is not to establish an endless contest in which TL must out-compute, outnumber, or destroy every hostile AI system. TL cannot guarantee that every external system will be identified or controlled. Its responsibility is narrower and more durable: govern the actions that seek access to TL-controlled economic execution, preserve evidence of those actions, record what was known and unknown, and make every authorization, refusal, hold, containment decision, and recovery independently examinable.
-
-A coordinated campaign may succeed in disrupting a service. It must not be allowed to erase the record of what it attempted, what the system observed, what the system could not establish, and how the responsible authorities responded.
-
-**The constitutional record must preserve not only what was done, but also what was attempted, what was refused, what remained uncertain, and why.**
-
-This is the evidentiary obligation of Ternary Logic under coordinated autonomous AI pressure. It is not a guarantee of invulnerability. It is a commitment to verifiable accountability.
-
 
 # **SECTION 11: POST-QUANTUM CRYPTOGRAPHIC MIGRATION**
 
